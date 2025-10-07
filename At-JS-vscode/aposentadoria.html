@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+    <body>
+        <head></head>
+        <script>
+            const nome = prompt("Digite seu nome")
+            const sexo = prompt("Digite seu sexo")
+            const idade = parseInt(prompt("Digite sua idade"))
+            const contribuicao = parseInt(prompt("Digite seus anos de contribuicao"))
+            const regra = idade + contribuicao
+            const estado = false
+
+            if (sexo == "masculino") {
+                if (contribuicao < 35) {alert("Erro, deve ser no minimo 35 anos")}
+                if (regra >= 95 && contribuicao >= 35) {alert("Você esta aposentado")}
+            } else {
+                alert("vc n esta aposentado")
+            }
+
+            if (sexo == "feminino") {
+                if (contribuicao < 30) {alert("Erro, deve ser no minimo 35 anos")}
+                if (regra >= 85 && contribuicao >= 30) {alert("Você esta aposentado")}
+            } else { 
+                alert("vc n esta aposentado")
+            }
+        </script>
+    </body>

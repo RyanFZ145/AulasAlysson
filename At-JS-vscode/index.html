@@ -1,0 +1,16 @@
+<body>
+    <head>
+        <title>Calculadora de IMC</title>
+    </head>
+    <script>
+        var nome = prompt("Digite seu nome")
+        var peso = prompt("Digite seu peso")
+        var altura = prompt("Digite sua altura")
+        var sexo = prompt("Digite seu sexo")
+
+        var imc = peso / (altura * altura)
+
+        if (imc >= 30) {alert(nome+", você esta acima do peso")}
+        if (imc <= 29.9) {alert(nome+", você não esta acima do peso")}
+    </script>
+</body>
